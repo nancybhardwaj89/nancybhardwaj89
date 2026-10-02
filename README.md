@@ -65,10 +65,10 @@ An advanced RAG pipeline built in Langflow to retrieve from a repository of 5,00
 <tr>
 <td width="50%" valign="top">
 
-### 🔎 [RAG Pipeline for E-commerce Test Cases](https://github.com/nancybhardwaj89/RAGPipeline-EcommerceTestCases)
-A Retrieval-Augmented Generation assistant built in Langflow that searches an e-commerce test-case repository and returns grounded, natural-language answers — using ChromaDB for vector storage, Mistral embeddings, and Groq's Llama 3.1 8B for generation. Includes a dedicated test suite covering positive retrieval, hallucination prevention, and prompt-injection resistance.
+### 🕵️ [HuntPilot - Autonomous Bug Hunting for Web Apps](https://github.com/nancybhardwaj89/huntpilot)
+An autonomous bug-hunter agent built with LangChain and Playwright that explores a web app from plain-English instructions, uses Playwright tools to navigate and probe flows, and reports suspected defects for QA review — acting like a "junior QA" whose findings a human verifies. Tested against QTB Bank, a purpose-built demo banking app, with a React + Vite UI for running hunts and reviewing results.
 
-`Langflow` `ChromaDB` `Mistral Embeddings` `Groq` `RAG` 
+`LangChain` `Playwright` `Groq` `AI Agents` `React` `Vite` `Autonomous Testing`
 
 </td>
 <td width="50%" valign="top">
