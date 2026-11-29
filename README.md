@@ -47,12 +47,22 @@
 <tr>
 <td width="50%" valign="top">
 
+### 🔌 [QA APIPilot - From Postman Collection to Jira Bug](https://github.com/nancybhardwaj89/qa-apipilot)
+A human-in-the-loop AI agent for API testing — browses Postman workspaces and collections, generates QA assertions for review, saves approved assertions back into the same collection, runs them, and logs failures as Jira bugs. Built with LangGraph, evaluated with LangSmith, and deployed on AWS EC2 with Docker Compose behind a React + Vite dashboard. *From Postman collection to Jira bug, with QA in control.*
+
+`LangGraph` `LangSmith` `Groq` `Postman API` `Jira API` `React` `Vite` `Docker` `AWS EC2` `Human-in-the-Loop`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🧠 [QAVentra - Where QA Knowledge Lives](https://github.com/nancybhardwaj89/QAVentra-Where-QA-Knowledge-Lives)
 A self-hosted, multi-source Hybrid RAG system giving QA engineers one cited answer grounded across Selenium/Playwright framework repos, a 5,000+ test case repository, JIRA tickets, PRDs/BRDs/SRSs, meeting notes, and Jenkins logs — with metadata-aware retrieval, hourly auto-ingestion with deletion handling, and an MCP server exposing the assistant as tools for team-wide use.
 
 `RAG` `Qdrant` `Groq` `FastAPI` `MCP` `Hybrid Search` `Reranking` `DeepEval` `Docker`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🧭 [TestCase Compass - Advanced RAG Assistant](https://github.com/nancybhardwaj89/TestCaseCompass-AdvancedRAGAssistant)
@@ -61,8 +71,6 @@ An advanced RAG pipeline built in Langflow to retrieve from a repository of 5,00
 `Langflow` `ChromaDB` `Mistral Embeddings` `NVIDIA Rerank` `HyDE` `Groq` `RAG` `RAGAS`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🕵️ [HuntPilot - Autonomous Bug Hunting for Web Apps](https://github.com/nancybhardwaj89/huntpilot)
@@ -71,6 +79,8 @@ An autonomous bug-hunter agent built with LangChain and Playwright that explores
 `LangChain` `Playwright` `Groq` `AI Agents` `React` `Vite` `Autonomous Testing`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🧾 [SprintReadyAI - QA Refinement Copilot](https://github.com/nancybhardwaj89/SprintReadyAI-QARefinementCopilot)
@@ -79,8 +89,6 @@ Production-ready n8n AI agent that reviews Jira stories for QA refinement readin
 `n8n` `OpenAI` `Jira API` `Slack API` `Promptfoo` `AI Agents`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 💬 [RAG Chat UI (Vite + React + n8n)](https://github.com/nancybhardwaj89/RagPipeline-UploadDoc-Chat-UI)
@@ -89,6 +97,8 @@ A deployed React frontend (Vite, hosted on Vercel) for a document-upload-and-cha
 `React` `Vite` `Vercel` `n8n` `RAG`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📚 [RAG Pipeline (n8n + Pinecone + Groq)](https://github.com/nancybhardwaj89/n8n-rag-pipeline-pinecone-groq)
@@ -97,8 +107,6 @@ A two-phase Retrieval-Augmented Generation system built in n8n — document inge
 `n8n` `RAG` `Pinecone` `Groq` `OpenAI Embeddings`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎫 [AI IT Support Triage Agent](https://github.com/nancybhardwaj89/AIAgent-IT-Support-Triage-multi-agent-n8n)
@@ -107,6 +115,8 @@ A multi-agent n8n workflow that classifies IT support tickets, auto-drafts respo
 `n8n` `Groq` `AI Agents` `Human-in-the-Loop`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🤖 [AI Test Case Generator](https://github.com/nancybhardwaj89/AITestCaseGenerator-Jira-Claude-Anthropic)
@@ -115,8 +125,6 @@ Pulls requirements from Jira and uses the Anthropic API to auto-generate structu
 `Python` `Anthropic API` `Jira API`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎭 [Playwright + TypeScript Framework](https://github.com/nancybhardwaj89/PlaywrightConcepts)
@@ -125,6 +133,8 @@ End-to-end UI automation framework using Page Object Model — reduces testing c
 `Playwright` `TypeScript`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🛒 [Swag Labs UI Framework](https://github.com/nancybhardwaj89/SwagLabsUIFramework)
