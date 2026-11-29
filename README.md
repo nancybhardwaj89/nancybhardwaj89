@@ -65,10 +65,10 @@ A self-hosted, multi-source Hybrid RAG system giving QA engineers one cited answ
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 [TestCase Compass - Advanced RAG Assistant](https://github.com/nancybhardwaj89/TestCaseCompass-AdvancedRAGAssistant)
-An advanced RAG pipeline built in Langflow to retrieve from a repository of 5,000+ test cases — combining HyDE query generation, semantic search (ChromaDB + Mistral embeddings), NVIDIA reranking, parent-document retrieval for full test-case context, and contextual compression before generating grounded answers with Groq.
+### 🛡️ [AssertPilot - MCP Agent QA & Security Observatory](https://github.com/nancybhardwaj89/AssertPilot-MCP-Agent-QA-Security-Observatory)
+A QA and security observatory for AI agents that validates every MCP tool call against the user's intent — scoring each action's risk (LOW → CRITICAL) and returning a PASS/BLOCK decision with findings. Includes an Agent Playground, an Attack Lab for prompt-injection testing, execution logs, a findings dashboard, and a live Groq-powered agent mode. *Test, secure, and trust every AI agent action.*
 
-`Langflow` `ChromaDB` `Mistral Embeddings` `NVIDIA Rerank` `HyDE` `Groq` `RAG` `RAGAS`
+`MCP` `AI Agents` `AI Security` `Prompt Injection` `Red Teaming` `Groq` `Python` `React` `Vite`
 
 </td>
 <td width="50%" valign="top">
