@@ -134,16 +134,6 @@ End-to-end UI automation framework using Page Object Model — reduces testing c
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 [Swag Labs UI Framework](https://github.com/nancybhardwaj89/SwagLabsUIFramework)
-E-commerce UI automation suite covering login, cart, and checkout flows.
-
-`Playwright` `TypeScript`
-
-</td>
-</tr>
 </table>
 
 > 💡 **Tip:** add a one-line description to each of these repos on GitHub (Settings → repo → About) so it shows up if you ever add pin cards back in.
